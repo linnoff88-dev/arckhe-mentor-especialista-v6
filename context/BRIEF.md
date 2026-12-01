@@ -6,8 +6,8 @@
 3. `~/.claude/skills/formato-curso-v6/references/V6-DESIGN.md` (visuais com markup pronto)
 4. `~/.claude/skills/formato-curso-v6/references/CHECKLIST-V6.md` (a rubrica que o script mede)
 5. **Aula-modelo aprovada (10/10):** `~/.claude/skills/formato-curso-v6/examples/aula-1-oswork.html`. Copie a estrutura e o tom. Molde vazio: `~/.claude/skills/formato-curso-v6/assets/aula-template.html`.
-6. **Currículo deste curso:** `~/projetos/mentor-especialista-v6/context/curriculo.md` (aluno, profissões, promessa, tipo e gancho de cada aula)
-7. **Glossário/perfil:** `~/projetos/mentor-especialista-v6/curso.json` (`perfil: tecnico` + `termos`: todo termo da lista que aparecer na aula precisa de `.gterm` na própria aula)
+6. **Currículo deste curso:** `~/projetos/arckhe-mentor-especialista-v6/context/curriculo.md` (aluno, profissões, promessa, tipo e gancho de cada aula)
+7. **Glossário/perfil:** `~/projetos/arckhe-mentor-especialista-v6/curso.json` (`perfil: tecnico` + `termos`: todo termo da lista que aparecer na aula precisa de `.gterm` na própria aula)
 
 ## Conteúdo de origem (fatos e números reais; nêo invente)
 - Plano detalhado e casos reais: `~/projetos/mentor-especialista-curso/PLANO-CURSO.md`
@@ -34,5 +34,5 @@ node ~/.claude/skills/formato-curso-v6/scripts/testar-motor.cjs $S/curso.html
 Itere até **toda aula ≥9/10, sem falha nos critérios 7, 8 e 10**, e o motor sem erro. Depois faça o **leitor simulado** (`references/TESTE-HUMANO.md` §1) em cada aula e corrija qualquer "travei".
 
 ## Entrega
-Copie de volta SOMENTE `aulas/aula-N.html` das suas aulas para `~/projetos/mentor-especialista-v6/aulas/`. Nêo mexa em curso.json, assets, landing, nem nas aulas dos outros. Sem commit. Sem API paga.
+Copie de volta SOMENTE `aulas/aula-N.html` das suas aulas para `~/projetos/arckhe-mentor-especialista-v6/aulas/`. Nêo mexa em curso.json, assets, landing, nem nas aulas dos outros. Sem commit. Sem API paga.
 Relate: nota do auditor por aula, o que corrigiu, resultado do leitor simulado e dúvidas de conteúdo.
