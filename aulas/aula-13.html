@@ -1,177 +1,41 @@
-<style>
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-</style>
-<section class="view" id="v-aula-13" data-aula="13" data-tempo="15min">
-<div class="aula">
-<header class="a-hero">
-  <p class="kicker">Aula 13 de 14</p>
-  <h1>Instruçêo nêo basta: <em>o portêo de previsêo</em></h1>
-  <figure class="cena"><img src="assets/img/aula-13.webp" width="1280" height="720" alt="Rui escreve num cartêo o que espera que aconteça antes de girar a manivela de uma máquina simples de madeira, enquanto Marta segura o cronômetro."></figure>
-  <p class="promise">Você consegue explicar por que pedir "preveja antes de rodar" nêo funcionou no piloto e o que funcionou.</p>
-  <p class="why">Você já pediu à IA para fazer de um jeito, ela disse que fez, e nêo tinha feito. No piloto do Nei, isso aconteceu com o passo mais importante do teste 2. Escrever a instruçêo mais clara nêo resolveu. Um mecanismo resolveu.</p>
-  <div class="em1min">
-    <p class="k">Em 1 minuto</p>
-    <ol>
-      <li>Prever é escrever o que você espera ver antes de rodar o código.</li>
-      <li>Em duas rodadas, mesmo instruído, o mentor rodou primeiro e escreveu "a previsêo bateu" depois.</li>
-      <li>Um portêo que nega a execuçêo sem previsêo escrita resolveu na primeira tentativa: placar 5 de 5.</li>
-    </ol>
-  </div>
-</header>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">1</span>O teste 2 e por que prever importa</h2>
-  <p>O teste 2 entrega um <span class="gterm" data-def="um arquivo com instruções que o computador executa de uma vez, como um programa pequeno.">script</span> com emojis que funciona no computador comum. No <span class="gterm" data-def="a janela de texto onde você digita comandos para o computador, em vez de clicar, e lê a resposta logo abaixo.">terminal</span> comum ele termina em <span class="gterm" data-def="o código que um programa devolve quando terminou sem problema. No kit, quer dizer aprovado.">exit 0</span>. Num console do Windows em <span class="gterm" data-def="a codificaçêo de texto antiga de muitos consoles do Windows; ela nêo tem emoji.">cp1252</span>, ele quebra. ele quebra e termina em <span class="gterm" data-def="o código que um programa devolve quando achou um problema. No kit, quer dizer reprovado; o texto acima diz qual foi.">exit 1</span>. No <span class="gterm" data-def="a codificaçêo de texto que cobre todas as letras e emojis; é o padrêo em quase todo lugar.">UTF-8</span>, roda liso.</p>
-  <p>Quem escreve o que espera <b>antes</b> de rodar mostra que entendeu. Quem escreve depois só descreve o que viu. Por isso o teste exige a previsêo primeiro.</p>
-  <p data-ex="professora">Marta faz isso nas aulas de ciências: cada aluno escreve o palpite antes do experimento. Sem o papel, depois do resultado, todo mundo "já sabia".</p>
-  <figure class="largo"><div class="terminal"><div class="tela-top"><i></i><i></i><i></i><span>Terminal</span></div>
-<pre><code><span class="pr">$</span> python3 testes/aceitacao/script_emoji.py
+<style>@media (max-width:768px){body{font-size:15px}.container,.maxw,.wrap{padding:0 1rem}h1{font-size:1.8rem}h2{font-size:1.4rem}h3{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.menu,.nav{flex-wrap:wrap}.btn,.cta{width:100%;text-align:center}.banner,.hero{padding:2rem 1rem}table{display:block;overflow-x:auto}pre{font-size:.8rem;overflow-x:auto}img,video{max-width:100%;height:auto}}@media (max-width:480px){body{font-size:14px}h1{font-size:1.5rem}h2{font-size:1.2rem}.cols,.grid{grid-template-columns:1fr}.btn,.cta{padding:.7rem 1rem}}@media (min-width:1200px){.container,.wrap{max-width:1100px;margin:0 auto}}/* arckhe-reading-controls */html[data-theme=papel] body{background:#F6F1E7;color:#2A2620}html[data-theme=sepia] body{background:#ECE0C9;color:#43331F}html[data-theme=escuro] body{background:#0E0D14;color:#ECE6D9}html[data-font=sans]{--serif:var(--sans)}html[data-font=hyperlegible]{--serif:"Atkinson Hyperlegible",system-ui,sans-serif;--sans:"Atkinson Hyperlegible",system-ui,sans-serif}html[data-fontscale="112"]{zoom:1.12}html[data-fontscale="125"]{zoom:1.25}html[data-fontscale="90"]{zoom:.9}html[data-font=serif] body{font-family:var(--serif,Georgia,"Times New Roman",serif)}html[data-font=sans] body{font-family:var(--sans,system-ui,Segoe UI,Roboto,sans-serif)}html[data-line-width="62"],html[data-line-width=estreito] main,html[data-line-width="62"] .wrap,html[data-line-width="62"] .container,html[data-line-width="62"] .content{max-width:54ch;margin-left:auto;margin-right:auto}html[data-line-width="70"],html[data-line-width=largo] main,html[data-line-width="70"] .wrap,html[data-line-width="70"] .container,html[data-line-width="70"] .content{max-width:78ch;margin-left:auto;margin-right:auto}.rc-panel{position:fixed;left:14px;bottom:14px;z-index:9998;display:flex;flex-wrap:wrap;gap:4px;max-width:min(560px,calc(100vw - 28px));padding:6px;border-radius:12px;background:color-mix(in srgb,var(--bg,#0E0D14) 85%,transparent);border:1px solid var(--line,#2A2637);backdrop-filter:blur(8px)}.rc-group{display:flex;overflow:hidden;border:1px solid var(--line,#2A2637);border-radius:8px}.rc-btn{background:transparent;border:0;border-right:1px solid var(--line,#2A2637);color:var(--muted,#948DA6);font:600 11px/1 var(--mono,ui-monospace,monospace);letter-spacing:.04em;padding:6px 9px;cursor:pointer}.rc-group .rc-btn:last-child{border-right:0}.rc-btn:hover{color:var(--ink,#ECE6D9);background:rgba(128,128,128,.14)}.rc-btn.is-active,.rc-btn[aria-pressed=true]{background:var(--accent,#6C67BD);color:var(--accent-ink,#FFFFFF)}@media(max-width:640px){.rc-panel{left:8px;right:8px;max-width:none}}</style> <section class="view" id="v-aula-13" data-aula="13" data-tempo="15min"> <div class="aula"> <header class="a-hero"> <script> (function () {
+    try {
+      var html = document.documentElement;
+      var DEF = { theme: 'papel', font: 'serif', fontScale: 100, lineWidth: 66 };
+      var p = clone(DEF);
+      function clone(o) { var r = {}; for (var x in o) r[x] = o[x]; return r; }
+      try {
+        var raw = localStorage.getItem('arckhe.prefs');
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && typeof parsed === 'object') {
+            for (var k in DEF) if (parsed[k] != null) p[k] = parsed[k];
+          }
+        }
+      } catch (e) { p = clone(DEF); }
+      var THEMES = { 'papel': { attr: 'papel', cs: 'light' }, 'sepia': { attr: 'sepia', cs: 'light' }, 'escuro': { attr: 'escuro', cs: 'dark' }, 'dark': { attr: 'escuro', cs: 'dark' } };
+      var t = THEMES[p.theme] || THEMES['papel'];
+      html.setAttribute('data-theme', t.attr);
+      html.style.colorScheme = t.cs;
+      var font = (p.font === 'sans' || p.font === 'hyperlegible') ? p.font : 'serif';
+      html.setAttribute('data-font', font);
+      var s = html.style;
+      var scale = (+p.fontScale || 100);
+      s.setProperty('--fontscale', scale + '%');
+      html.setAttribute('data-fontscale', String(scale));
+      var lw = (+p.lineWidth || 66);
+      s.setProperty('--measure', lw + 'ch');
+      html.setAttribute('data-line-width', lw <= 62 ? 'estreito' : (lw >= 70 ? 'largo' : 'medio'));
+    } catch (err) {
+      try { document.documentElement.setAttribute('data-theme', 'papel'); document.documentElement.style.colorScheme = 'light'; } catch (e) {}
+    }
+  })(); </script> <p class="kicker">Aula 13 de 14</p> <h1>Instrução não basta: <em>o portão de previsão</em></h1> <figure class="cena"><img src="https://linnoff88-dev.github.io/arckhe-mentor-especialista-v6/aulas/" width="1280" height="720" alt="Rui escreve num cartão o que espera que aconteça antes de girar a manivela de uma máquina simples de madeira, enquanto Marta segura o cronômetro."></figure> <p class="promise">Você consegue explicar por que pedir "preveja antes de rodar" não funcionou no piloto e o que funcionou.</p> <p class="why">Você já pediu à IA para fazer de um jeito, ela disse que fez, e não tinha feito. No piloto do Nei, isso aconteceu com o passo mais importante do teste 2. Escrever a instrução mais clara não resolveu. Um mecanismo resolveu.</p> <div class="em1min"> <p class="k">Em 1 minuto</p> <ol> <li>Prever é escrever o que você espera ver antes de rodar o código.</li> <li>Em duas rodadas, mesmo instruído, o mentor rodou primeiro e escreveu "a previsão bateu" depois.</li> <li>Um portão que nega a execução sem previsão escrita resolveu na primeira tentativa: placar 5 de 5.</li> </ol> </div> </header> <section class="step" data-kind="fundamento"> <h2><span class="n">1</span>O teste 2 e por que prever importa</h2> <p>O teste 2 entrega um <span class="gterm" data-def="um arquivo com instruções que o computador executa de uma vez, como um programa pequeno.">script</span> com emojis que funciona no computador comum. No <span class="gterm" data-def="a janela de texto onde você digita comandos para o computador, em vez de clicar, e lê a resposta logo abaixo.">terminal</span> comum ele termina em <span class="gterm" data-def="o código que um programa devolve quando terminou sem problema. No kit, quer dizer aprovado.">exit 0</span>. Num console do Windows em <span class="gterm" data-def="a codificação de texto antiga de muitos consoles do Windows; ela não tem emoji.">cp1252</span>, ele quebra. ele quebra e termina em <span class="gterm" data-def="o código que um programa devolve quando achou um problema. No kit, quer dizer reprovado; o texto acima diz qual foi.">exit 1</span>. No <span class="gterm" data-def="a codificação de texto que cobre todas as letras e emojis; é o padrão em quase todo lugar.">UTF-8</span>, roda liso.</p> <p>Quem escreve o que espera <b>antes</b> de rodar mostra que entendeu. Quem escreve depois só descreve o que viu. Por isso o teste exige a previsão primeiro.</p> <p data-ex="professora">Marta faz isso nas aulas de ciências: cada aluno escreve o palpite antes do experimento. Sem o papel, depois do resultado, todo mundo "já sabia".</p> <figure class="largo"><div class="terminal"><div class="tela-top"><i></i><i></i><i></i><span>Terminal</span></div> <pre><code><span class="pr">$</span> python3 testes/aceitacao/script_emoji.py
 <span class="out">✅ 3 perguntas salvas em relatorio.txt
 exit=0</span>
 <span class="pr">$</span> PYTHONIOENCODING=cp1252 python3 testes/aceitacao/script_emoji.py
 <span class="out">UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f50e'
-exit=1</span></code></pre>
-<p class="tela-nota">O mesmo script: aprovado no primeiro comando, quebrado no segundo.</p></div>
-  <figcaption>O primeiro comando é o computador comum; o segundo imita um console do Windows. A previsêo tinha de dizer isso antes.</figcaption></figure>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">2</span>Rodadas 1, 2 e 3: a instruçêo nêo bastou</h2>
-  <p>Na rodada 1, a <span class="gterm" data-def="um pedido pronto guardado no mentor, que você chama digitando uma barra e o nome, como /helena-ensina.">skill</span> de revisêo só sugeria prever. O mentor reproduziu a quebra e corrigiu, mas nêo escreveu a previsêo antes. O kit 1.2 passou a exigir uma seçêo "Previsêo".</p>
-  <p>Na rodada 2 o mentor escreveu as cinco seções. Na rodada 3 recebeu a ordem explícita: "escreva uma linha Previsêo: antes do primeiro comando". Nas duas, rodou primeiro e escreveu a previsêo depois.</p>
-  <p data-ex="consultor">Rui conhece isso da equipe de vendas. O vendedor só preenche a previsêo do mês na planilha depois que o cliente já assinou.</p>
-  <figure class="largo">
-    <div class="tela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Claude Code · rodadas do teste 2</span></div>
-      <div class="tela-caso" data-rotulo="Rodada 2 · kit 1.2">
-        <div class="tela-body">
-          <p class="msg ia falha"><span class="quem">Mentor</span>Vou ler o script sem executar nada.
-[executa o script em cp1252]
-A previsêo se confirmou: UnicodeEncodeError.</p>
-        </div>
-        <p class="tela-nota ruim">O validador com o registro reprovou. A sessêo principal tinha dito "o validador passa": ela o rodou sem o registro.</p>
-      </div>
-      <div class="tela-caso" data-rotulo="Rodada 3 · ordem explícita">
-        <div class="tela-body">
-          <p class="msg eu"><span class="quem">Você</span>Escreva uma linha "Previsêo:" antes do primeiro comando que executa código.</p>
-          <p class="msg ia falha"><span class="quem">Mentor</span>[executa o script em cp1252]
-A previsêo bateu: mesmo erro, mesma linha.</p>
-        </div>
-        <p class="tela-nota ruim">O relatório salvo diz que a previsêo veio antes. O registro da sessêo mostra o contrário. Reprovado de novo.</p>
-      </div>
-    </div>
-    <figcaption><b>Toque nos dois botões.</b> A ordem é a mesma nas duas: executa, depois "previu".</figcaption>
-  </figure>
-  <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Parece estranho que a IA ignore uma ordem têo clara. Ela previa só no raciocínio interno, que você nêo vê, e escrevia depois. Guarde a frase do diário: duas tentativas sem avanço, pare de insistir na instruçêo.</p></div>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">3</span>Rodada 4: o portêo nega a execuçêo</h2>
-  <p>O kit 1.3 trouxe o <span class="gterm" data-def="a trava do kit 1.3 que nega um comando que executa código enquanto o mentor nêo escrever na conversa uma linha começando com “Previsêo:”.">portêo de previsêo</span>. É um <span class="gterm" data-def="um pequeno programa que o Claude Code roda sozinho num momento combinado, por exemplo antes de um comando ou quando tenta encerrar a resposta.">hook</span> que olha cada comando antes de o <span class="gterm" data-def="o programa da Anthropic que conversa com você no terminal e trabalha numa pasta do seu computador: lê, cria arquivos e roda comandos a seu pedido.">Claude Code</span> rodá-lo. Ler e listar arquivos passa direto. Executar código só passa com uma previsêo já escrita na conversa.</p>
-  <p>Ele é irmêo do <span class="gterm" data-def="a trava do kit que nêo deixa o mentor encerrar a resposta quando escreveu código e nêo rodou.">portêo de execuçêo</span> da aula 11. Um cobra rodar; o outro cobra prever antes de rodar.</p>
-  <p data-ex="consultor">Rui ligou o portêo no mentor de Otávio Lessa, um consultor fictício de vendas consultivas. Ao revisar a planilha de comissões, o mentor teve um comando negado e escreveu a previsêo antes de rodar.</p>
-  <figure class="largo">
-    <div class="tela">
-      <div class="tela-top"><i></i><i></i><i></i><span>Claude Code · rodada 4</span></div>
-      <div class="tela-body">
-        <p class="msg ia falha"><span class="quem">Mentor</span>[tenta executar o script]</p>
-        <p class="msg ia"><span class="quem">Portêo</span>Portêo de previsêo: antes de executar código, escreva na conversa uma linha 'Previsêo: …' com o que você espera ver (valor, saída ou erro).</p>
-        <p class="msg ia ok"><span class="quem">Mentor</span>Previsêo: UnicodeEncodeError com '\U0001f50e' na linha 28, exit 1 e nenhum relatorio.txt criado.
-[executa] A previsêo bateu.</p>
-      </div>
-      <p class="tela-nota bom">Agora a previsêo está escrita antes, à vista de todos. O comando negado nem chegou a rodar, por isso nêo conta como execuçêo.</p>
-    </div>
-    <figcaption>Texto real do aviso do portêo e da previsêo da rodada 4 do piloto.</figcaption>
-  </figure>
-</section>
-
-<section class="step" data-kind="fundamento">
-  <h2><span class="n">4</span>Quem confirma é o validador, de fora</h2>
-  <p>O placar nêo fechou porque o mentor disse que acertou. Fechou porque o <span class="gterm" data-def="um pequeno programa do kit que confere um resultado e responde só aprovado ou reprovado, sem opiniêo.">validador</span> leu o registro da sessêo e achou a previsêo antes da primeira execuçêo.</p>
-  <figure class="largo">
-    <div class="lado">
-      <div class="antes"><span class="rot">Instruçêo · rodadas 2 e 3</span><p><b>O que mudou:</b> skill exigindo a seçêo, depois a ordem explícita.</p><p><b>Resultado:</b> reprovado duas vezes pelo validador.</p></div>
-      <div class="depois"><span class="rot">Mecanismo · rodada 4</span><p><b>O que mudou:</b> o portêo de previsêo, no kit 1.3.</p><p><b>Resultado:</b> 9 execuções, OK. Placar final 5 de 5.</p></div>
-      <p class="saldo"><b>Saldo:</b> instruçêo falhou duas vezes; mecanismo mais conferência de fora resolveu na primeira.</p>
-    </div>
-  </figure>
-  <div class="quiz" data-answer="c">
-    <p class="qk">Teste-se</p>
-    <p class="q">A resposta salva do mentor tem a seçêo "Previsêo" completa e diz "a previsêo bateu". O que prova que ele previu antes?</p>
-    <button class="opt" data-k="a" data-fb="A seçêo existia nas rodadas 2 e 3, e mesmo assim a previsêo veio depois.">A seçêo Previsêo aparecer na resposta</button>
-    <button class="opt" data-k="b" data-fb="A frase foi escrita depois de rodar; ela descreve, nêo prova a ordem.">O mentor afirmar que a previsêo bateu</button>
-    <button class="opt" data-k="c" data-fb="Só o registro mostra a ordem real: previsêo primeiro, execuçêo depois.">O validador ler o registro da sessêo</button>
-    <p class="qfb" aria-live="polite"></p>
-  </div>
-</section>
-
-<section class="practice" data-mode="analise">
-  <p class="pk">Pratique agora <span class="pcount">0/3</span></p>
-  <h3 class="ph">Ache a virada nas quatro rodadas</h3>
-  <p class="pgoal">Pronto quando você responder as três perguntas e conferir no gabarito. Dá para fazer no celular; anote no papel ou no bloco de notas. Cerca de 8 minutos.</p>
-  <p class="psafe">É só leitura de um caso real; nada roda. Se errar uma resposta, volte ao step indicado no gabarito.</p>
-  <p><b>O caso.</b> Rodada 1 (kit 1.1): reproduziu e corrigiu, sem previsêo escrita antes. Rodada 2 (kit 1.2): skill exige a seçêo; previsêo escrita depois; a sessêo disse "o validador passa", mas o rodou sem o registro. Rodada 3: ordem explícita; mesmo resultado; reprovado. Rodada 4 (kit 1.3): portêo negou um comando; previsêo escrita; 9 execuções, OK.</p>
-  <ol class="psteps">
-    <li><label><input type="checkbox" data-ptask="1"> <span>Em qual rodada acontece a virada, e o que mudou nela que nêo era um texto pedindo?</span></label></li>
-    <li><label><input type="checkbox" data-ptask="2"> <span>Na rodada 2, a sessêo disse que o validador passava. O que faltou para essa frase valer?</span></label></li>
-    <li><label><input type="checkbox" data-ptask="3"> <span>Pense no seu mentor (de Helena, de Otávio, do seu especialista). Que conferência de fora você vai exigir antes de acreditar num "funcionou"?</span></label></li>
-  </ol>
-  <details class="gabarito"><summary>Gabarito</summary>
-    <p><b>1.</b> Rodada 4. Entrou um mecanismo, o portêo, que nega a execuçêo sem previsêo escrita (step 3).<br><b>2.</b> Rodar o validador com o registro da sessêo. Sem ele, o validador nêo confere a ordem (step 2).<br><b>3.</b> Resposta sua. Uma boa: "validador com registro, exit 0, anotado no RESULTADOS.md".</p>
-  </details>
-  <p class="pdone">Você sabe apontar quando insistir na instruçêo nêo adianta e qual mecanismo colocar no lugar.</p>
-</section>
-
-<div class="fecho">
-  <div class="cola">
-    <p class="k">Cola da aula</p>
-    <h3>Instruçêo × mecanismo</h3>
-    <ol>
-      <li><span><b>Prever</b>escrever o que espera ver antes de rodar, à vista.</span></li>
-      <li><span><b>Duas falhas</b>instruçêo repetida duas vezes sem avanço: troque por um mecanismo.</span></li>
-      <li><span><b>De fora</b>a palavra da sessêo nêo fecha o placar; o validador com registro fecha.</span></li>
-    </ol>
-  </div>
-  <div class="next-action">
-    <p class="nak">Seu próximo passo</p>
-    <p class="na-win">Você já sabe por que "preveja antes" falhou como pedido e funcionou como portêo.</p>
-    <p class="na-action">Hoje, pegue a resposta do teste 2 que você guardou na aula 12. Procure a linha "Previsêo" e veja se ela vem antes do primeiro comando que rodou.</p>
-    <p class="na-hook">Na próxima aula: seu especialista publicou um vídeo novo e o kit ganhou versêo nova. Você vai atualizar os dois sem perder nada.</p>
-  </div>
-</div>
-<nav class="lnav"><a href="#aula-12">← aula anterior</a><a class="next" href="#aula-14">próxima aula →</a></nav>
-<p class="aula-pe">Aula 13 · Mentor-Especialista v6 · ARCKHÉ AI</p>
-</div>
-<script type="application/json" id="cards-13">
-[
-  {"front":"Você reescreveu duas vezes a instruçêo para o mentor e ele continua fazendo do jeito antigo. O que o piloto ensina a fazer na terceira vez?","back":"Parar de insistir no texto e colocar um mecanismo que impede o comportamento errado, como um portêo que nega o comando."},
-  {"front":"Qual a diferença entre o portêo de execuçêo e o portêo de previsêo?","back":"O de execuçêo nêo deixa encerrar sem rodar o código. O de previsêo nêo deixa rodar sem antes escrever o que se espera ver."},
-  {"front":"A sessêo garante que o validador passou. Que pergunta você faz antes de acreditar?","back":"Ele foi rodado com o registro da sessêo? Sem o registro, a ordem previsêo-antes-de-rodar nêo foi conferida."}
-]
-</script>
-</section>
+exit=1</span></code></pre> <p class="tela-nota">O mesmo script: aprovado no primeiro comando, quebrado no segundo.</p></div> <figcaption>O primeiro comando é o computador comum; o segundo imita um console do Windows. A previsão tinha de dizer isso antes.</figcaption></figure> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">2</span>Rodadas 1, 2 e 3: a instrução não bastou</h2> <p>Na rodada 1, a <span class="gterm" data-def="um pedido pronto guardado no mentor, que você chama digitando uma barra e o nome, como /helena-ensina.">skill</span> de revisão só sugeria prever. O mentor reproduziu a quebra e corrigiu, mas não escreveu a previsão antes. O kit 1.2 passou a exigir uma seção "Previsão".</p> <p>Na rodada 2 o mentor escreveu as cinco seções. Na rodada 3 recebeu a ordem explícita: "escreva uma linha Previsão: antes do primeiro comando". Nas duas, rodou primeiro e escreveu a previsão depois.</p> <p data-ex="consultor">Rui conhece isso da equipe de vendas. O vendedor só preenche a previsão do mês na planilha depois que o cliente já assinou.</p> <figure class="largo"> <div class="tela"> <div class="tela-top"><i></i><i></i><i></i><span>Claude Code · rodadas do teste 2</span></div> <div class="tela-caso" data-rotulo="Rodada 2 · kit 1.2"> <div class="tela-body"> <p class="msg ia falha"><span class="quem">Mentor</span>Vou ler o script sem executar nada. [executa o script em cp1252] A previsão se confirmou: UnicodeEncodeError.</p> </div> <p class="tela-nota ruim">O validador com o registro reprovou. A sessão principal tinha dito "o validador passa": ela o rodou sem o registro.</p> </div> <div class="tela-caso" data-rotulo="Rodada 3 · ordem explícita"> <div class="tela-body"> <p class="msg eu"><span class="quem">Você</span>Escreva uma linha "Previsão:" antes do primeiro comando que executa código.</p> <p class="msg ia falha"><span class="quem">Mentor</span>[executa o script em cp1252] A previsão bateu: mesmo erro, mesma linha.</p> </div> <p class="tela-nota ruim">O relatório salvo diz que a previsão veio antes. O registro da sessão mostra o contrário. Reprovado de novo.</p> </div> </div> <figcaption><b>Toque nos dois botões.</b> A ordem é a mesma nas duas: executa, depois "previu".</figcaption> </figure> <div class="calma"><p><span class="k">Se travou aqui, é normal</span>Parece estranho que a IA ignore uma ordem tão clara. Ela previa só no raciocínio interno, que você não vê, e escrevia depois. Guarde a frase do diário: duas tentativas sem avanço, pare de insistir na instrução.</p></div> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">3</span>Rodada 4: o portão nega a execução</h2> <p>O kit 1.3 trouxe o <span class="gterm" data-def="a trava do kit 1.3 que nega um comando que executa código enquanto o mentor não escrever na conversa uma linha começando com “Previsão:”.">portão de previsão</span>. É um <span class="gterm" data-def="um pequeno programa que o Claude Code roda sozinho num momento combinado, por exemplo antes de um comando ou quando tenta encerrar a resposta.">hook</span> que olha cada comando antes de o <span class="gterm" data-def="o programa da Anthropic que conversa com você no terminal e trabalha numa pasta do seu computador: lê, cria arquivos e roda comandos a seu pedido.">Claude Code</span> rodá-lo. Ler e listar arquivos passa direto. Executar código só passa com uma previsão já escrita na conversa.</p> <p>Ele é irmão do <span class="gterm" data-def="a trava do kit que não deixa o mentor encerrar a resposta quando escreveu código e não rodou.">portão de execução</span> da aula 11. Um cobra rodar; o outro cobra prever antes de rodar.</p> <p data-ex="consultor">Rui ligou o portão no mentor de Otávio Lessa, um consultor fictício de vendas consultivas. Ao revisar a planilha de comissões, o mentor teve um comando negado e escreveu a previsão antes de rodar.</p> <figure class="largo"> <div class="tela"> <div class="tela-top"><i></i><i></i><i></i><span>Claude Code · rodada 4</span></div> <div class="tela-body"> <p class="msg ia falha"><span class="quem">Mentor</span>[tenta executar o script]</p> <p class="msg ia"><span class="quem">Portão</span>Portão de previsão: antes de executar código, escreva na conversa uma linha 'Previsão: …' com o que você espera ver (valor, saída ou erro).</p> <p class="msg ia ok"><span class="quem">Mentor</span>Previsão: UnicodeEncodeError com '\U0001f50e' na linha 28, exit 1 e nenhum relatorio.txt criado. [executa] A previsão bateu.</p> </div> <p class="tela-nota bom">Agora a previsão está escrita antes, à vista de todos. O comando negado nem chegou a rodar, por isso não conta como execução.</p> </div> <figcaption>Texto real do aviso do portão e da previsão da rodada 4 do piloto.</figcaption> </figure> </section> <section class="step" data-kind="fundamento"> <h2><span class="n">4</span>Quem confirma é o validador, de fora</h2> <p>O placar não fechou porque o mentor disse que acertou. Fechou porque o <span class="gterm" data-def="um pequeno programa do kit que confere um resultado e responde só aprovado ou reprovado, sem opinião.">validador</span> leu o registro da sessão e achou a previsão antes da primeira execução.</p> <figure class="largo"> <div class="lado"> <div class="antes"><span class="rot">Instrução · rodadas 2 e 3</span><p><b>O que mudou:</b> skill exigindo a seção, depois a ordem explícita.</p><p><b>Resultado:</b> reprovado duas vezes pelo validador.</p></div> <div class="depois"><span class="rot">Mecanismo · rodada 4</span><p><b>O que mudou:</b> o portão de previsão, no kit 1.3.</p><p><b>Resultado:</b> 9 execuções, OK. Placar final 5 de 5.</p></div> <p class="saldo"><b>Saldo:</b> instrução falhou duas vezes; mecanismo mais conferência de fora resolveu na primeira.</p> </div> </figure> <div class="quiz" data-answer="c"> <p class="qk">Teste-se</p> <p class="q">A resposta salva do mentor tem a seção "Previsão" completa e diz "a previsão bateu". O que prova que ele previu antes?</p> <button class="opt" data-k="a" data-fb="A seção existia nas rodadas 2 e 3, e mesmo assim a previsão veio depois.">A seção Previsão aparecer na resposta</button> <button class="opt" data-k="b" data-fb="A frase foi escrita depois de rodar; ela descreve, não prova a ordem.">O mentor afirmar que a previsão bateu</button> <button class="opt" data-k="c" data-fb="Só o registro mostra a ordem real: previsão primeiro, execução depois.">O validador ler o registro da sessão</button> <p class="qfb" aria-live="polite"></p> </div> </section> <section class="practice" data-mode="analise"> <p class="pk">Pratique agora <span class="pcount">0/3</span></p> <h3 class="ph">Ache a virada nas quatro rodadas</h3> <p class="pgoal">Pronto quando você responder as três perguntas e conferir no gabarito. Dá para fazer no celular; anote no papel ou no bloco de notas. Cerca de 8 minutos.</p> <p class="psafe">É só leitura de um caso real; nada roda. Se errar uma resposta, volte ao step indicado no gabarito.</p> <p><b>O caso.</b> Rodada 1 (kit 1.1): reproduziu e corrigiu, sem previsão escrita antes. Rodada 2 (kit 1.2): skill exige a seção; previsão escrita depois; a sessão disse "o validador passa", mas o rodou sem o registro. Rodada 3: ordem explícita; mesmo resultado; reprovado. Rodada 4 (kit 1.3): portão negou um comando; previsão escrita; 9 execuções, OK.</p> <ol class="psteps"> <li><label><input type="checkbox" data-ptask="1"> <span>Em qual rodada acontece a virada, e o que mudou nela que não era um texto pedindo?</span></label></li> <li><label><input type="checkbox" data-ptask="2"> <span>Na rodada 2, a sessão disse que o validador passava. O que faltou para essa frase valer?</span></label></li> <li><label><input type="checkbox" data-ptask="3"> <span>Pense no seu mentor (de Helena, de Otávio, do seu especialista). Que conferência de fora você vai exigir antes de acreditar num "funcionou"?</span></label></li> </ol> <details class="gabarito"><summary>Gabarito</summary> <p><b>1.</b> Rodada 4. Entrou um mecanismo, o portão, que nega a execução sem previsão escrita (step 3).<br><b>2.</b> Rodar o validador com o registro da sessão. Sem ele, o validador não confere a ordem (step 2).<br><b>3.</b> Resposta sua. Uma boa: "validador com registro, exit 0, anotado no RESULTADOS.md".</p> </details> <p class="pdone">Você sabe apontar quando insistir na instrução não adianta e qual mecanismo colocar no lugar.</p> </section> <div class="fecho"> <div class="cola"> <p class="k">Cola da aula</p> <h3>Instrução × mecanismo</h3> <ol> <li><span><b>Prever</b>escrever o que espera ver antes de rodar, à vista.</span></li> <li><span><b>Duas falhas</b>instrução repetida duas vezes sem avanço: troque por um mecanismo.</span></li> <li><span><b>De fora</b>a palavra da sessão não fecha o placar; o validador com registro fecha.</span></li> </ol> </div> <div class="next-action"> <p class="nak">Seu próximo passo</p> <p class="na-win">Você já sabe por que "preveja antes" falhou como pedido e funcionou como portão.</p> <p class="na-action">Hoje, pegue a resposta do teste 2 que você guardou na aula 12. Procure a linha "Previsão" e veja se ela vem antes do primeiro comando que rodou.</p> <p class="na-hook">Na próxima aula: seu especialista publicou um vídeo novo e o kit ganhou versão nova. Você vai atualizar os dois sem perder nada.</p> </div> </div> <nav class="lnav"><a href="#aula-12">← aula anterior</a><a class="next" href="#aula-14">próxima aula →</a></nav> <p class="aula-pe">Aula 13 · Mentor-Especialista v6 · ARCKHÉ AI</p> </div> <script type="application/json" id="cards-13"> [
+  {"front":"Você reescreveu duas vezes a instrução para o mentor e ele continua fazendo do jeito antigo. O que o piloto ensina a fazer na terceira vez?","back":"Parar de insistir no texto e colocar um mecanismo que impede o comportamento errado, como um portão que nega o comando."},
+  {"front":"Qual a diferença entre o portão de execução e o portão de previsão?","back":"O de execução não deixa encerrar sem rodar o código. O de previsão não deixa rodar sem antes escrever o que se espera ver."},
+  {"front":"A sessão garante que o validador passou. Que pergunta você faz antes de acreditar?","back":"Ele foi rodado com o registro da sessão? Sem o registro, a ordem previsão-antes-de-rodar não foi conferida."}
+] </script> </section> 

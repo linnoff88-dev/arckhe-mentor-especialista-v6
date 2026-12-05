@@ -13,6 +13,6 @@ Curso aberto (formato ARCKHÉ AI v6, aulas de uns 15 minutos): **uma IA que ensi
 
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-mentor-especialista-v6/cursos/317-mentor-especialista-v6-uma-ia-que-ensina-do-jeito-de-quem-voce-admira/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-mentor-especialista-v6/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-mentor-especialista-v6/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-mentor-especialista-v6/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-mentor-especialista-v6/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-mentor-especialista-v6/)
